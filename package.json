@@ -1,5 +1,5 @@
 {
-  "name": "inglesdebolso",
+  "name": "ingles-de-bolso-pagina",
   "private": true,
   "version": "0.1.0",
   "type": "module",
@@ -7,7 +7,7 @@
     "dev": "vite",
     "prepare:images": "node scripts/prepare-images.mjs",
     "validate:assets": "node scripts/prepare-images.mjs --validate-only",
-    "prebuild": "node -e \"console.log('Assets incorporados para o GitHub')\"",
+    "prebuild": "pnpm prepare:images && pnpm validate:assets",
     "build": "tsc -b && vite build && node scripts/build-seo.mjs",
     "predeploy": "pnpm build",
     "cloudflare:check": "pnpm predeploy && node scripts/check-pages.mjs",

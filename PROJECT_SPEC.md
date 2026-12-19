@@ -35,7 +35,7 @@
 - Revisar veracidade na cópia: a data dinâmica não comprova prazo real da oferta; desativar a barra se não houver uma condição autorizada.
 
 ## Hero
-- Imagem de demonstração: /images/hero-mockup.svg
+- Imagem de demonstração: /images/hero-mockup.webp
 - Alt: Mockup do produto
 - H1: [Diga o que o produto resolve] com o [nome do método ou mecanismo] em apenas [prazo do resultado]
 - Parágrafo: Explique como o método funciona, quais benefícios principais ele entrega e para quem ele é indicado, incluindo uma objeção comum que o produto consegue superar.
@@ -138,7 +138,7 @@
 - Suporte: não informado
 
 ## Assets
-Todos em `public/images/`. A Hero usa hero-mockup.svg; os demais slots de produto usam placeholders. Os três SVGs protegidos estão incluídos.
+Todos em `public/images/`. A Hero usa hero-mockup.webp; os demais slots de produto usam placeholders. Os três SVGs protegidos estão incluídos.
 
 | Uso | Arquivo | Proporção | Alt |
 |---|---|---|---|

@@ -31,3 +31,35 @@ mark{background:linear-gradient(transparent 58%,#ffe45c 58%);color:inherit;paddi
   .hero h1{font-size:28px}
   .hero .lead{font-size:16px}
 }
+
+/* Detalhes modelados da página de referência, adaptados ao azul do Inglês de Bolso. */
+.brand-bar{display:flex;align-items:center;justify-content:center;gap:12px;padding:12px 20px;background:linear-gradient(110deg,var(--brand-primary-dark),var(--brand-primary),var(--brand-primary-light));color:#fff;text-align:center}
+.brand-bar strong{font-size:18px;letter-spacing:.08em}
+.brand-bar span{color:#fde047;font-weight:600}
+.section-title-with-subtitle{margin-bottom:12px}
+.section-subtitle{max-width:760px;margin:0 auto 40px;text-align:center;font-size:18px}
+.section-eyebrow{margin:0 0 40px;color:var(--brand-primary);font-weight:800;letter-spacing:.08em;text-align:center}
+.trust-line{margin:10px 0 0;text-align:center;font-size:14px;font-weight:600}
+.card-tag{background:linear-gradient(110deg,var(--brand-primary-dark),var(--brand-primary),var(--brand-primary-light),var(--brand-primary))}
+.bonus{text-align:center}
+.bonus .card-tag{margin-inline:auto}
+.included-badge{display:inline-flex;margin-top:8px;padding:6px 14px;border-radius:999px;background:#fde047;color:#713f12;font-size:13px;font-weight:800;letter-spacing:.06em}
+.bonus-summary{margin:36px 0 0;text-align:center;font-size:20px;font-weight:700}
+.offer-card .feature-list svg{color:#16a34a}
+.offer-card.featured{background:linear-gradient(110deg,var(--brand-primary-dark),var(--brand-primary),var(--brand-primary-light),var(--brand-primary))}
+.offer-card.featured .feature-list svg{color:#fde047}
+.offer-card.featured .price strong{color:#fde047}
+.offer-card.featured .offer-badge{background:linear-gradient(110deg,#15803d,#16a34a,#22c55e,#16a34a)}
+.offer-card.featured .offer-action .button{background:linear-gradient(110deg,#15803d,#16a34a,#22c55e,#16a34a);color:#fff}
+.offer-card .button{white-space:nowrap}
+.offers-bottom-trust{margin:28px 0 0;text-align:center;font-weight:600}
+.modal{background:linear-gradient(110deg,var(--brand-primary-dark),var(--brand-primary),var(--brand-primary-light),var(--brand-primary))}
+.modal .feature-list svg{color:#fde047}
+.modal .price strong{color:#fde047}
+.modal .button{background:linear-gradient(110deg,#15803d,#16a34a,#22c55e,#16a34a);color:#fff;max-width:100%}
+.modal .button-secondary{background:transparent;border:2px solid rgba(255,255,255,.75);color:#fff;box-shadow:none}
+@media(max-width:767px){.brand-bar{flex-direction:column;gap:2px}.brand-bar strong{font-size:16px}.brand-bar span{font-size:14px}.section-subtitle{font-size:16px;margin-bottom:32px}.offer-card .button{white-space:normal}}
+
+/* A página precisa rolar verticalmente mesmo quando o gesto começa num carrossel. */
+html,body{overflow-y:auto}
+.carousel{touch-action:pan-x pan-y;overscroll-behavior-x:contain}

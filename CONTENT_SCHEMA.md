@@ -99,7 +99,7 @@ export const seo = {
 ```
 
 ## Assets
-Arquivos em `public/images/`, referenciados como `/images/arquivo.svg`.
+Arquivos em `public/images/`, referenciados como `/images/arquivo.webp`.
 Nomes: minúsculas, sem espaço/acento, `kebab-case`.
 Somente WebP pode ser publicado, exceto os vetores protegidos `/images/selo-garantia-7-dias.svg`, `/images/metodos-pagamento-seguranca.svg` e `/images/selos-seguranca-compra.svg`. `pnpm prepare:images` converte os demais formatos aceitos, normaliza nomes e exclui o original somente depois de validar o WebP gerado.
 

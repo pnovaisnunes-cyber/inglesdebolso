@@ -18,6 +18,6 @@ PNG, JPG, JPEG, AVIF, TIFF, GIF e outros SVGs são fontes temporárias: execute 
 
 Preserve as proporções e o assunto principal. Hero usa contain; módulos, bônus e resultados usam cover. Não distorça nem fabrique provas. Use alt descritivo, priorize a Hero e aplique lazy-load fora da primeira dobra.
 
-Referencie os arquivos como /images/hero.svg, /images/resultado-01.svg, /images/modulo-01.svg e /images/bonus-01.svg. A imagem de Open Graph deve ter URL pública absoluta em src/config/seo.ts. Não acrescente imagens a seções que não têm um slot previsto.
+Referencie os arquivos como /images/hero.webp, /images/resultado-01.webp, /images/modulo-01.webp e /images/bonus-01.webp. A imagem de Open Graph deve ter URL pública absoluta em src/config/seo.ts. Não acrescente imagens a seções que não têm um slot previsto.
 
 Antes de publicar, execute `pnpm validate:assets` e `pnpm cloudflare:check`. Confira imagens quebradas, cortes, legibilidade, alt e layout em desktop e mobile. Placeholders e slots vazios não bloqueiam o build nem a publicação.

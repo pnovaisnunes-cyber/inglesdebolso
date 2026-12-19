@@ -43,12 +43,12 @@ if (!validateOnly) {
     const relative = path.relative(imagesDir, file)
     const directory = path.dirname(relative)
     const normalizedBase = kebab(path.basename(file, extension)) || 'imagem'
-    const normalizedRelative = path.join(directory, `${normalizedBase}.svg`)
+    const normalizedRelative = path.join(directory, `${normalizedBase}.webp`)
     const destination = path.join(imagesDir, normalizedRelative)
 
     if (extension === '.svg' && allowedSvg.has(relative.split(path.sep).join('/'))) continue
 
-    if (extension === '.svg') {
+    if (extension === '.webp') {
       if (relative !== normalizedRelative) {
         await fs.rename(file, destination)
         await updateReferences(relative, normalizedRelative)
@@ -66,7 +66,7 @@ if (!validateOnly) {
     }
 
     const temporary = `${destination}.tmp`
-    await sharp(file, { animated: true }).svg({ quality: config.svgQuality, effort: 6 }).toFile(temporary)
+    await sharp(file, { animated: true }).webp({ quality: config.webpQuality, effort: 6 }).toFile(temporary)
     await sharp(temporary).metadata()
     await fs.rename(temporary, destination)
     await updateReferences(relative, normalizedRelative)
@@ -83,11 +83,11 @@ for (const file of await walk(imagesDir)) {
     if (path.basename(file) !== `${kebab(path.basename(file, extension))}.svg`) errors.push(`${relative}: nome fora do padrão kebab-case`)
     continue
   }
-  if (extension !== '.svg') {
+  if (extension !== '.webp') {
     errors.push(`${relative}: somente WebP é aceito em public/images`)
     continue
   }
-  if (path.basename(file) !== `${kebab(path.basename(file, extension))}.svg`) errors.push(`${relative}: nome fora do padrão kebab-case`)
+  if (path.basename(file) !== `${kebab(path.basename(file, extension))}.webp`) errors.push(`${relative}: nome fora do padrão kebab-case`)
   const stat = await fs.stat(file)
   if (stat.size > config.maxImageSizeKb * 1024) errors.push(`${relative}: excede ${config.maxImageSizeKb} KB`)
   try {
