@@ -63,3 +63,18 @@ mark{background:linear-gradient(transparent 58%,#ffe45c 58%);color:inherit;paddi
 /* A página precisa rolar verticalmente mesmo quando o gesto começa num carrossel. */
 html,body{overflow-y:auto}
 .carousel{touch-action:pan-x pan-y;overscroll-behavior-x:contain}
+
+/* Ajustes de uma linha e detalhes de oferta pedidos em 2026-12-19. */
+.trust-line,.offers-bottom-trust{white-space:nowrap;font-size:clamp(11px,3.4vw,14px)}
+.hero-action{width:min(100%,360px)}
+.bonus .card-tag{max-width:100%;white-space:nowrap;font-size:clamp(10px,3vw,13px);padding-inline:12px}
+.bonus-value-row{display:flex;align-items:center;justify-content:center;gap:10px;margin-top:14px}
+.bonus-value-row s{color:var(--brand-primary);font-size:20px;font-weight:800;text-decoration-thickness:2px}
+.bonus-value-row .included-badge{margin-top:0;border-radius:6px}
+.bonus-total{margin-top:36px;text-align:center}
+.bonus-total>p:first-child{margin-bottom:4px;font-weight:600}
+.bonus-total>s{display:block;color:var(--brand-primary);font-size:34px;font-weight:800;text-decoration-thickness:3px}
+.bonus-total .bonus-summary{margin-top:10px}
+.offer-card.featured .bonus-value,.modal .bonus-value{color:#fde047}
+.brand-bar span{white-space:nowrap;font-size:clamp(11px,3.2vw,16px)}
+@media(max-width:767px){.brand-bar{gap:2px}.bonus .card-tag{letter-spacing:-.02em}}

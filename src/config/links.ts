@@ -2,7 +2,7 @@ export const links = {
   checkoutSimple: '',
   checkoutComplete: '',
   checkoutUpgrade: '',
-  privacy: '',
-  terms: '',
+  privacy: '/privacidade.html',
+  terms: '/termos.html',
   support: '',
 }
