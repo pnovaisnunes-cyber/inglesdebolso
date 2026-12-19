@@ -16,14 +16,14 @@ export const pageContent = {
     securityImageAlt: 'Selos de compra segura, satisfação garantida e privacidade protegida',
   },
   results: {
-    title: 'Veja como é ==usar no dia a dia==',
+    title: 'Veja o que dizem ==quem já estuda com os mapas==',
     items: [
-      { src: '/images/resultado-01.svg', alt: 'Demonstração de uso dos mapas mentais impressos', label: 'Demonstração · Mapas impressos', ratio: '2:3' as const },
-      { src: '/images/resultado-02.svg', alt: 'Demonstração de uso do mapa mental no aeroporto', label: 'Demonstração · Aeroporto', ratio: '2:3' as const },
-      { src: '/images/resultado-03.svg', alt: 'Demonstração do mapa mental no restaurante', label: 'Demonstração · Restaurante', ratio: '2:3' as const },
-      { src: '/images/resultado-04.svg', alt: 'Demonstração do mapa mental para entrevista', label: 'Demonstração · Entrevista', ratio: '2:3' as const },
-      { src: '/images/resultado-05.svg', alt: 'Demonstração do kit completo de mapas mentais', label: 'Demonstração · Kit completo', ratio: '2:3' as const },
-      { src: '/images/resultado-06.svg', alt: 'Demonstração de página do material nível A1', label: 'Demonstração · Nível A1', ratio: '2:3' as const },
+      { src: '/images/resultado-01.svg', alt: 'Depoimento de Gustavo Lima sobre os mapas mentais de Estrutura de Frases', label: 'Depoimento · Gustavo Lima', ratio: '2:3' as const },
+      { src: '/images/resultado-02.svg', alt: 'Depoimento de Juliana Torres sobre os mapas mentais de Tempos Verbais', label: 'Depoimento · Juliana Torres', ratio: '2:3' as const },
+      { src: '/images/resultado-03.svg', alt: 'Depoimento de Fernanda Melo sobre os mapas mentais de Travel Vocabulary', label: 'Depoimento · Fernanda Melo', ratio: '2:3' as const },
+      { src: '/images/resultado-04.svg', alt: 'Depoimento de Thiago Rocha sobre o mapa mental de Listening', label: 'Depoimento · Thiago Rocha', ratio: '2:3' as const },
+      { src: '/images/resultado-05.svg', alt: 'Depoimento de Carlos Mendes sobre os mapas mentais de Phrasal Verbs', label: 'Depoimento · Carlos Mendes', ratio: '2:3' as const },
+      { src: '/images/resultado-06.svg', alt: 'Depoimento de Amanda Ribeiro sobre o mapa mental de Present Perfect', label: 'Depoimento · Amanda Ribeiro', ratio: '2:3' as const },
     ],
   },
   previews: {
